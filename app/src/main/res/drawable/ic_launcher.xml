@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="48dp" android:height="48dp" android:viewportWidth="48" android:viewportHeight="48">
+    <path android:fillColor="#FF1F4FD8" android:pathData="M2,24A22,22 0 1 0 46,24A22,22 0 1 0 2,24Z" />
+    <path android:fillColor="#33000000" android:pathData="M23.17,8.44H26.5A5.56,5.56 0 0 1 32.06,14.0V36.22A5.56,5.56 0 0 1 26.5,41.78H23.17A5.56,5.56 0 0 1 17.61,36.22V14.0A5.56,5.56 0 0 1 23.17,8.44Z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M22.33,7.33H25.67A5.56,5.56 0 0 1 31.22,12.89V35.11A5.56,5.56 0 0 1 25.67,40.67H22.33A5.56,5.56 0 0 1 16.78,35.11V12.89A5.56,5.56 0 0 1 22.33,7.33Z" />
+    <path android:fillColor="#FFE5484D" android:pathData="M22.22,11.780000000000001A1.78,1.78 0 1 0 25.78,11.780000000000001A1.78,1.78 0 1 0 22.22,11.780000000000001Z" />
+    <path android:fillColor="#FF2B5FE0" android:pathData="M18.72,20.94A5.28,5.28 0 1 0 29.28,20.94A5.28,5.28 0 1 0 18.72,20.94Z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M22.0,20.94A2.0,2.0 0 1 0 26.0,20.94A2.0,2.0 0 1 0 22.0,20.94Z" />
+    <path android:fillColor="#FFB9C6E4" android:pathData="M20.67,29.0H21.78A1.11,1.11 0 0 1 22.89,30.11V30.11A1.11,1.11 0 0 1 21.78,31.22H20.67A1.11,1.11 0 0 1 19.56,30.11V30.11A1.11,1.11 0 0 1 20.67,29.0Z" />
+    <path android:fillColor="#FFB9C6E4" android:pathData="M26.22,29.0H27.33A1.11,1.11 0 0 1 28.439999999999998,30.11V30.11A1.11,1.11 0 0 1 27.33,31.22H26.22A1.11,1.11 0 0 1 25.11,30.11V30.11A1.11,1.11 0 0 1 26.22,29.0Z" />
+    <path android:fillColor="#FFB9C6E4" android:pathData="M20.94,33.44H20.94A1.39,1.39 0 0 1 22.33,34.83V37.06A1.39,1.39 0 0 1 20.94,38.44H20.94A1.39,1.39 0 0 1 19.56,37.06V34.83A1.39,1.39 0 0 1 20.94,33.44Z" />
+    <path android:fillColor="#FFB9C6E4" android:pathData="M27.060000000000002,33.44H27.060000000000002A1.39,1.39 0 0 1 28.439999999999998,34.83V37.06A1.39,1.39 0 0 1 27.060000000000002,38.44H27.060000000000002A1.39,1.39 0 0 1 25.67,37.06V34.83A1.39,1.39 0 0 1 27.060000000000002,33.44Z" />
+</vector>
